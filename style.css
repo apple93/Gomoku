@@ -1,0 +1,63 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh; /* 讓整個頁面高度都可置中 */
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+}
+
+h1 {
+  margin: 20px 0 10px 0;
+}
+
+#status {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(15, 40px);
+  grid-template-rows: repeat(15, 40px);
+  gap: 1px;
+  background: #000;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  background: #f0d9b5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.black::before,
+.white::before {
+  content: "";
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.black::before {
+  background: black;
+}
+
+.white::before {
+  background: white;
+  border: 1px solid #000;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
